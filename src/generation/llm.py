@@ -48,22 +48,38 @@ class LLMClient:
                 "GEMINI_API_KEY is not configured. Add it in Settings or .env."
             )
         from google import genai
+        from google.genai import types
 
         client = self._gemini_clients.get(api_key)
         if client is None:
             client = genai.Client(api_key=api_key)
             self._gemini_clients[api_key] = client
-        interaction = client.interactions.create(
+
+        sdk_version = str(getattr(genai, "__version__", "3.0.0"))
+        if hasattr(client, "interactions") and not sdk_version.startswith(("0.", "1.", "2.")):
+            interaction = client.interactions.create(
+                model=self.cfg.gemini_model,
+                input=user_prompt,
+                system_instruction=system_instruction,
+                generation_config={
+                    "thinking_level": "low",
+                    "max_output_tokens": max(self.cfg.llm_max_tokens, 2048),
+                },
+                store=False,
+            )
+            text = interaction.output_text or ""
+            return text, self.cfg.gemini_model
+
+        response = client.models.generate_content(
             model=self.cfg.gemini_model,
-            input=user_prompt,
-            system_instruction=system_instruction,
-            generation_config={
-                "thinking_level": "low",
-                "max_output_tokens": max(self.cfg.llm_max_tokens, 2048),
-            },
-            store=False,
+            contents=user_prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=system_instruction,
+                temperature=self.cfg.llm_temperature,
+                max_output_tokens=max(self.cfg.llm_max_tokens, 2048),
+            ),
         )
-        text = interaction.output_text or ""
+        text = getattr(response, "text", None) or ""
         return text, self.cfg.gemini_model
 
     def _call_groq(self, system_instruction: str, user_prompt: str) -> tuple[str, str]:
