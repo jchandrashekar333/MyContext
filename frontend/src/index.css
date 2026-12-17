@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-serif-display {
+    font-family: "Instrument Serif", Georgia, serif;
+  }
+
+  .font-mono-code {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  input.dark-input:-webkit-autofill,
+  input.dark-input:-webkit-autofill:hover,
+  input.dark-input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #0b0b0b inset;
+    -webkit-text-fill-color: #ffffff;
+    caret-color: #ffffff;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+}
+
+@keyframes mascot-eyes-idle {
+  0%,
+  14% {
+    transform: translate(0px, 0px);
+  }
+  22%,
+  34% {
+    transform: translate(34px, -10px);
+  }
+  42%,
+  52% {
+    transform: translate(6px, 4px);
+  }
+  60%,
+  72% {
+    transform: translate(-32px, -6px);
+  }
+  80%,
+  90% {
+    transform: translate(-20px, 14px);
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
+
+@keyframes mascot-eyes-search {
+  0%,
+  100% {
+    transform: translate(-32px, -4px);
+  }
+  25% {
+    transform: translate(34px, -10px);
+  }
+  50% {
+    transform: translate(-28px, 10px);
+  }
+  75% {
+    transform: translate(32px, 8px);
+  }
+}
+
+.animate-mascot-eyes {
+  animation: mascot-eyes-idle 4.8s cubic-bezier(0.45, 0, 0.2, 1) infinite;
+}
+
+.animate-mascot-eyes-search {
+  animation: mascot-eyes-search 1.1s ease-in-out infinite;
+}

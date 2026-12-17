@@ -1,0 +1,502 @@
+[
+  {
+    "id": "Q001",
+    "topic": "DfAM Fundamentals",
+    "question": "What specific design principles were identified by Rosen [96] for DfAM, and what was his prediction regarding the development trajectory of AM design tools?"
+  },
+  {
+    "id": "Q002",
+    "topic": "DfAM Fundamentals",
+    "question": "What is the primary difference between DfAM and DfM in the context of additive manufacturing?"
+  },
+  {
+    "id": "Q003",
+    "topic": "DfAM Fundamentals",
+    "question": "What is the primary focus of Thompson et al.'s survey regarding AM design?"
+  },
+  {
+    "id": "Q004",
+    "topic": "DfAM Fundamentals",
+    "question": "How does the current synthesis build upon previous efforts in DfAM?"
+  },
+  {
+    "id": "Q005",
+    "topic": "DfAM Fundamentals",
+    "question": "What are some key benefits of integrating lattice structures into additive manufacturing designs?"
+  },
+  {
+    "id": "Q006",
+    "topic": "DfAM Fundamentals",
+    "question": "How does reinforcement learning contribute to optimizing process parameters in additive manufacturing?"
+  },
+  {
+    "id": "Q007",
+    "topic": "DfAM Fundamentals",
+    "question": "What are some of the critical challenges faced by the widespread utilization of Additive Manufacturing (AM) for mass production?"
+  },
+  {
+    "id": "Q008",
+    "topic": "DfAM Fundamentals",
+    "question": "What role does precision metrology play in ensuring the alignment between digital designs and physical parts during the DfAM process?"
+  },
+  {
+    "id": "Q009",
+    "topic": "DfAM Fundamentals",
+    "question": "What is the primary difference between additive manufacturing and traditional subtractive methods?"
+  },
+  {
+    "id": "Q010",
+    "topic": "DfAM Fundamentals",
+    "question": "How does the introduction of AI and ML contribute to the integration of DfAM?"
+  },
+  {
+    "id": "Q011",
+    "topic": "Topology Optimization",
+    "question": "What is the main focus of [70] Zein I, Hutmacher DW, Tan KC, et al. Fused deposition modeling of novel scaffold architectures for tissue engineering applications?"
+  },
+  {
+    "id": "Q012",
+    "topic": "Topology Optimization",
+    "question": "According to [79] Zhang K, Cheng G, what type of three-dimensional high-resolution topology optimization considers additive manufacturing constraints?"
+  },
+  {
+    "id": "Q013",
+    "topic": "Topology Optimization",
+    "question": "What is the main focus of the study described in these papers?"
+  },
+  {
+    "id": "Q014",
+    "topic": "Topology Optimization",
+    "question": "What is the primary difference between using a meshing technique and pre-defined lattice cell units for generating a large-scale parametric lattice structure?"
+  },
+  {
+    "id": "Q015",
+    "topic": "Topology Optimization",
+    "question": "What is one of the main challenges faced during the integration of topology optimization into AM processes?"
+  },
+  {
+    "id": "Q016",
+    "topic": "Topology Optimization",
+    "question": "How does thermal history affect the final product performance during AM procedures?"
+  },
+  {
+    "id": "Q017",
+    "topic": "Topology Optimization",
+    "question": "What is the main difference between density-based topology optimization and evolutionary (ESO) method?"
+  },
+  {
+    "id": "Q018",
+    "topic": "Topology Optimization",
+    "question": "How does the Solid Isotropic Material With Penalization (SIMP) method differ from traditional homogenization in topology optimization?"
+  },
+  {
+    "id": "Q019",
+    "topic": "Topology Optimization",
+    "question": "What is the main focus of the work described in Bendsøe's book 'Topology Optimization: Theory, Methods, and Applications'?"
+  },
+  {
+    "id": "Q020",
+    "topic": "Topology Optimization",
+    "question": "According to the passage, what is one key challenge addressed in the field of topology optimization as discussed by various researchers?"
+  },
+  {
+    "id": "Q021",
+    "topic": "Manufacturability Constraints",
+    "question": "What is the main advantage of integrating topology optimization with additive manufacturing?"
+  },
+  {
+    "id": "Q022",
+    "topic": "Manufacturability Constraints",
+    "question": "How does the overhang constraint affect the design process in topology optimization?"
+  },
+  {
+    "id": "Q023",
+    "topic": "Manufacturability Constraints",
+    "question": "What are some common examples of failed builds caused by improper support structures?"
+  },
+  {
+    "id": "Q024",
+    "topic": "Manufacturability Constraints",
+    "question": "How do support structures contribute to improving thermal management in additive manufacturing?"
+  },
+  {
+    "id": "Q025",
+    "topic": "Manufacturability Constraints",
+    "question": "What happens to the part if the support is not strong enough?"
+  },
+  {
+    "id": "Q026",
+    "topic": "Manufacturability Constraints",
+    "question": "How should parts typically be oriented to minimize the need for supports?"
+  },
+  {
+    "id": "Q027",
+    "topic": "Manufacturability Constraints",
+    "question": "What is the primary reason for the necessity of support structures in additive manufacturing?"
+  },
+  {
+    "id": "Q028",
+    "topic": "Manufacturability Constraints",
+    "question": "How do buoyancy force and shrinkage affect the production of SLS parts?"
+  },
+  {
+    "id": "Q029",
+    "topic": "Manufacturability Constraints",
+    "question": "What is the main difference between the size matching and scaling (SMS) method and the traditional sizing optimization method?"
+  },
+  {
+    "id": "Q030",
+    "topic": "Manufacturability Constraints",
+    "question": "How does the hierarchical stiffened thin-wall structural optimization differ from other methods in terms of its application in aerospace structures?"
+  },
+  {
+    "id": "Q031",
+    "topic": "Support Structures",
+    "question": "What is one of the primary objectives of designing support structures in additive manufacturing?"
+  },
+  {
+    "id": "Q032",
+    "topic": "Support Structures",
+    "question": "How does reducing contact area contribute to the success of additive manufacturing processes?"
+  },
+  {
+    "id": "Q033",
+    "topic": "Support Structures",
+    "question": "What are some common types of support structures used in additive manufacturing?"
+  },
+  {
+    "id": "Q034",
+    "topic": "Support Structures",
+    "question": "How does the choice of support structure affect the final product's properties?"
+  },
+  {
+    "id": "Q035",
+    "topic": "Support Structures",
+    "question": "What is the primary benefit of using non-contact support structures in additive manufacturing?"
+  },
+  {
+    "id": "Q036",
+    "topic": "Support Structures",
+    "question": "How does the thermal conductivity of the powder bed compare to that of the supports in conventional contact supports?"
+  },
+  {
+    "id": "Q037",
+    "topic": "Support Structures",
+    "question": "What are the primary functions of support structures in additive manufacturing (AM)?"
+  },
+  {
+    "id": "Q038",
+    "topic": "Support Structures",
+    "question": "What is the primary purpose of designing support structures in Additive Manufacturing (AM), according to the given text?"
+  },
+  {
+    "id": "Q039",
+    "topic": "Support Structures",
+    "question": "What are some common examples of biomimetic support structures?"
+  },
+  {
+    "id": "Q040",
+    "topic": "Support Structures",
+    "question": "How do glass sponge-inspired designs compare to conventional lattice designs in terms of compressive properties?"
+  },
+  {
+    "id": "Q041",
+    "topic": "Build Orientation",
+    "question": "What does the term 'anisotropy' refer to in the context of additive manufacturing?"
+  },
+  {
+    "id": "Q042",
+    "topic": "Build Orientation",
+    "question": "Why is it crucial to consider the print orientation when designing parts for additive manufacturing?"
+  },
+  {
+    "id": "Q043",
+    "topic": "Build Orientation",
+    "question": "What is the primary reason for the stair-stepping effect mentioned in the passage?"
+  },
+  {
+    "id": "Q044",
+    "topic": "Build Orientation",
+    "question": "How does the build direction affect the mechanical properties of AM components?"
+  },
+  {
+    "id": "Q045",
+    "topic": "Build Orientation",
+    "question": "What is the primary factor that influences the build direction in Additive Manufacturing (AM)?"
+  },
+  {
+    "id": "Q046",
+    "topic": "Build Orientation",
+    "question": "How does the stair-stepping effect affect the final quality of the manufactured object?"
+  },
+  {
+    "id": "Q047",
+    "topic": "Build Orientation",
+    "question": "What is the formula used to calculate the optimal build orientation?"
+  },
+  {
+    "id": "Q048",
+    "topic": "Build Orientation",
+    "question": "How does the flatness error relate to the cylindricity error according to the passage?"
+  },
+  {
+    "id": "Q049",
+    "topic": "Residual Stress",
+    "question": "What is the main difference between the contour method and the curvature method used for measuring residual stress in compact tension specimens?"
+  },
+  {
+    "id": "Q050",
+    "topic": "Residual Stress",
+    "question": "How does the selection of process parameters affect the residual stress distribution in Ti-6Al-4V processed by selective laser melting?"
+  },
+  {
+    "id": "Q051",
+    "topic": "Residual Stress",
+    "question": "How does reducing the scanning speed affect the formation of residual stress in Metal Additive Manufacturing?"
+  },
+  {
+    "id": "Q052",
+    "topic": "Residual Stress",
+    "question": "What challenges do numerical simulations face when predicting residual stress in large MAM parts compared to small parts?"
+  },
+  {
+    "id": "Q053",
+    "topic": "Residual Stress",
+    "question": "What is the primary difference between the scanning strategies for PBF and DED processes?"
+  },
+  {
+    "id": "Q054",
+    "topic": "Residual Stress",
+    "question": "How does varying the scan vector length affect the temperature evolution in the powder bed?"
+  },
+  {
+    "id": "Q055",
+    "topic": "Residual Stress",
+    "question": "What is the impact of varying the hatch distance on the residual stress distribution?"
+  },
+  {
+    "id": "Q056",
+    "topic": "Residual Stress",
+    "question": "How does the scanning speed affect the residual stress in the MAM process?"
+  },
+  {
+    "id": "Q057",
+    "topic": "Process Parameters",
+    "question": "What factors primarily influence the thermal history of the AM process?"
+  },
+  {
+    "id": "Q058",
+    "topic": "Process Parameters",
+    "question": "How does the choice of process parameters impact the mechanical properties of the AM part?"
+  },
+  {
+    "id": "Q059",
+    "topic": "Process Parameters",
+    "question": "What are some examples of key objective metrics mentioned in the text?"
+  },
+  {
+    "id": "Q060",
+    "topic": "Process Parameters",
+    "question": "How does the key parameter set differ between PBF and DED processes according to the text?"
+  },
+  {
+    "id": "Q061",
+    "topic": "Process Parameters",
+    "question": "What is the primary reason for adopting the elliptical criteria in previous studies?"
+  },
+  {
+    "id": "Q062",
+    "topic": "Process Parameters",
+    "question": "How does the level of uncertainty during the printing process affect the optimization of process parameters?"
+  },
+  {
+    "id": "Q063",
+    "topic": "Process Parameters",
+    "question": "What are the key challenges in generating surrogate models for process parameter optimization?"
+  },
+  {
+    "id": "Q064",
+    "topic": "Process Parameters",
+    "question": "How do Kouraytem et al. suggest addressing the limitations of traditional experimentation in process parameter optimization?"
+  },
+  {
+    "id": "Q065",
+    "topic": "Material Selection",
+    "question": "What is the primary advantage of using the quiet element method?"
+  },
+  {
+    "id": "Q066",
+    "topic": "Material Selection",
+    "question": "How does the inactive element method differ from the quiet element method?"
+  },
+  {
+    "id": "Q067",
+    "topic": "Material Selection",
+    "question": "What are the three main categories of traditional AM materials mentioned in the literature review?"
+  },
+  {
+    "id": "Q068",
+    "topic": "Material Selection",
+    "question": "According to the passage, what limitation does the development of products made by AM technologies face due to the AM process itself?"
+  },
+  {
+    "id": "Q069",
+    "topic": "Material Selection",
+    "question": "What is the primary focus of the proposed methodology?"
+  },
+  {
+    "id": "Q070",
+    "topic": "Material Selection",
+    "question": "How does the availability of technology and manufacturing constraints influence the screening process?"
+  },
+  {
+    "id": "Q071",
+    "topic": "Material Selection",
+    "question": "What are the main advantages and disadvantages of NURBS translation compared to voxel-based meshing?"
+  },
+  {
+    "id": "Q072",
+    "topic": "Material Selection",
+    "question": "How does voxel-based meshing compare to NURBS translation in terms of computational expense and automation?"
+  },
+  {
+    "id": "Q073",
+    "topic": "Lattice Structures",
+    "question": "What is the main focus of the study presented in this section?"
+  },
+  {
+    "id": "Q074",
+    "topic": "Lattice Structures",
+    "question": "How does the concept of 'graded lattice structure' differ from a 'uniform lattice structure' according to the passage?"
+  },
+  {
+    "id": "Q075",
+    "topic": "Lattice Structures",
+    "question": "What is the primary advantage of using a solid-lattice hybrid structure over purely solid and purely lattice designs?"
+  },
+  {
+    "id": "Q076",
+    "topic": "Lattice Structures",
+    "question": "How does the bionic bamboo lattice structure differ from the uniform lattice structure according to Wen et al.'s study?"
+  },
+  {
+    "id": "Q077",
+    "topic": "Lattice Structures",
+    "question": "What are the two primary types of lattice structures described in the text?"
+  },
+  {
+    "id": "Q078",
+    "topic": "Lattice Structures",
+    "question": "According to the passage, why is it challenging to integrate lattice structures into components using traditional manufacturing methods?"
+  },
+  {
+    "id": "Q079",
+    "topic": "Lattice Structures",
+    "question": "How can lattice structures contribute to reducing the weight of an additively manufactured component while maintaining structural performance?"
+  },
+  {
+    "id": "Q080",
+    "topic": "Lattice Structures",
+    "question": "How does the hierarchical stiffened thin-wall structural optimization differ from other methods discussed in the passage?"
+  },
+  {
+    "id": "Q081",
+    "topic": "Post-Processing",
+    "question": "What are the key factors that need to be carefully controlled during the heat treatment of 3D-printed parts?"
+  },
+  {
+    "id": "Q082",
+    "topic": "Post-Processing",
+    "question": "How does the type of furnace used during heat treatment affect the outcome of 3D-printed parts?"
+  },
+  {
+    "id": "Q083",
+    "topic": "Post-Processing",
+    "question": "What are some benefits of complex heat treatments for additive manufactured parts?"
+  },
+  {
+    "id": "Q084",
+    "topic": "Post-Processing",
+    "question": "How do complex heat treatments affect the mechanical properties of 3D-printed parts?"
+  },
+  {
+    "id": "Q085",
+    "topic": "Post-Processing",
+    "question": "What are two potential disadvantages of using post-processing heat treatments?"
+  },
+  {
+    "id": "Q086",
+    "topic": "Post-Processing",
+    "question": "How does heat treatment impact the thermal and electrical conductivity of parts made through additive manufacturing?"
+  },
+  {
+    "id": "Q087",
+    "topic": "Energy Efficiency",
+    "question": "What is the significance of integrating Digital Twins into additive manufacturing?"
+  },
+  {
+    "id": "Q088",
+    "topic": "Energy Efficiency",
+    "question": "How does the development of a holistic framework contribute to achieving energy efficiency in additive manufacturing?"
+  },
+  {
+    "id": "Q089",
+    "topic": "Energy Efficiency",
+    "question": "What is the primary reason for considering energy efficiency in additive manufacturing?"
+  },
+  {
+    "id": "Q090",
+    "topic": "Energy Efficiency",
+    "question": "How does the design of the printed object influence the energy usage in additive manufacturing?"
+  },
+  {
+    "id": "Q091",
+    "topic": "Energy Efficiency",
+    "question": "What is one method mentioned in the passage to improve the printing process?"
+  },
+  {
+    "id": "Q092",
+    "topic": "Energy Efficiency",
+    "question": "According to the passage, what is a critical area identified for further investigation regarding energy efficiency in additive manufacturing?"
+  },
+  {
+    "id": "Q093",
+    "topic": "AM Technologies",
+    "question": "What is the main focus of Zhang et al.'s study regarding the fatigue properties of laser powder bed fusion stainless steel?"
+  },
+  {
+    "id": "Q094",
+    "topic": "AM Technologies",
+    "question": "How does Nezhadfar et al. investigate the synergistic effects of surface roughness and heat treatment on the fatigue behavior of additively manufactured 17-4 PH stainless steel?"
+  },
+  {
+    "id": "Q095",
+    "topic": "AM Technologies",
+    "question": "What distinguishes polymer powder bed fusion processes from other AM processes?"
+  },
+  {
+    "id": "Q096",
+    "topic": "AM Technologies",
+    "question": "How does the vertical anisotropy affect parts made using polymer powder bed fusion?"
+  },
+  {
+    "id": "Q097",
+    "topic": "AM Technologies",
+    "question": "What is the primary difference between Material Extrusion (MEX) and Vat Photopolymerization (VPP) in terms of their application?"
+  },
+  {
+    "id": "Q098",
+    "topic": "AM Technologies",
+    "question": "According to the passage, what is one of the key challenges faced during large-format additive manufacturing of polymers?"
+  },
+  {
+    "id": "Q099",
+    "topic": "AM Technologies",
+    "question": "What type of energy source is used in Electron Beam Powder Bed Fusion of Metals (EBM)?"
+  },
+  {
+    "id": "Q100",
+    "topic": "AM Technologies",
+    "question": "How does Laser Beam Powder Bed Fusion of Metals (SLM) differ from other PBF technologies?"
+  }
+]
