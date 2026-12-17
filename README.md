@@ -1,3 +1,13 @@
+---
+title: MyContext
+emoji: 📁
+colorFrom: red
+colorTo: gray
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
 # MyContext: Hybrid Retrieval & Cited Document Assistant
 
 A full-stack **Retrieval-Augmented Generation (RAG)** web app combining **BM25**, **FAISS Dense Retrieval (`BAAI/bge-small-en-v1.5`)**, **Reciprocal Rank Fusion (RRF)**, **Cross-Encoder Reranking (`ms-marco-MiniLM-L-6-v2`)** with reference-noise filtering, and **Gemini / Groq LLM generation** backed by **SQLite**, with per-account private uploads and page-level PDF citation inspection.
