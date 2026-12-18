@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import os
 import re
+import sys
 from typing import Any
 from sentence_transformers import CrossEncoder
 
@@ -39,7 +41,9 @@ class CrossEncoderReranker:
     @property
     def model(self) -> CrossEncoder:
         if self._model is None:
-            self._model = CrossEncoder(self.model_name)
+            # On HF ZeroGPU, FastAPI runs outside @spaces.GPU so PyTorch must stay on CPU
+            device = "cpu" if ("spaces" in sys.modules or os.environ.get("SPACE_ID")) else None
+            self._model = CrossEncoder(self.model_name, device=device)
         return self._model
 
     def _text_windows(self, text: str) -> list[str]:

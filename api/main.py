@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field
 from src.config.settings import Settings, settings
 from src.db.database import verify_password
 from src.evaluation.metrics import evaluate_experiment_results, load_json
+from src.generation.llm import LLMConfigError
 from src.pipeline.fusionrag import FusionRAGPipeline
 
 # Observed Colab E4-v5 100-question metrics (Cell 117) used when local eval JSONs aren't copied yet
@@ -264,7 +265,7 @@ def create_app(custom_settings: Settings | None = None) -> FastAPI:
                 user_email=current_user["email"],
                 provider_override=body.provider_override,
             )
-        except ValueError as exc:
+        except (ValueError, LLMConfigError) as exc:
             raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
 
     @app.get("/api/logs")

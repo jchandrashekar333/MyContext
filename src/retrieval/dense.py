@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import os
+import sys
 from pathlib import Path
 from typing import Any
 import faiss
@@ -19,7 +21,9 @@ class DenseRetriever:
     @property
     def model(self) -> SentenceTransformer:
         if self._model is None:
-            self._model = SentenceTransformer(self.model_name)
+            # On HF ZeroGPU, FastAPI runs outside @spaces.GPU so PyTorch must stay on CPU
+            device = "cpu" if ("spaces" in sys.modules or os.environ.get("SPACE_ID")) else None
+            self._model = SentenceTransformer(self.model_name, device=device)
         return self._model
 
     def encode_texts(self, texts: list[str]) -> np.ndarray:
